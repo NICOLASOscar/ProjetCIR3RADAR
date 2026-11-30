@@ -1,4 +1,4 @@
-# Radar Doppler portatif — Projet CIR3 (Groupe 4)
+# Radar Doppler portatif - Projet CIR3 (Groupe 4)
 
 Radar de vitesse portatif : un capteur **HB100** (effet Doppler 10,525 GHz) est conditionné par une chaîne d'amplification, mesuré par un **PIC18F46K22**, affiché sur un **LCD**, puis la vitesse est destinée à être transmise en **LoRa** (SX1272). Le tout est alimenté par une pile 9 V et logé dans un boîtier imprimé en 3D.
 
@@ -11,7 +11,7 @@ Radar de vitesse portatif : un capteur **HB100** (effet Doppler 10,525 GHz) est 
 | Partie | État |
 |---|---|
 | Capteur HB100 + amplification | Fonctionnel, mais **bruité** (hystérésis manquante sur le comparateur) |
-| Mesure de fréquence / vitesse (PIC18) | Fonctionnel (testé à l'oscilloscope) — **code source perdu** |
+| Mesure de fréquence / vitesse (PIC18) | Fonctionnel (testé à l'oscilloscope) : **code source perdu** |
 | Affichage LCD | Fonctionnel |
 | Alimentation 9 V → 5 V → 3,3 V | Fonctionnelle |
 | PCB (Altium) | Conçu et fabriqué ; fichier PcbDoc récupéré (v66), non revérifié |
