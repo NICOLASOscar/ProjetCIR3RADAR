@@ -1,0 +1,14 @@
+Output: Gerber Files
+Type  : Gerber
+From  : Variant [[No Variations]] of Project [PCB_Project.PrjPcb]
+   Generated File[RadarPCB.DOC.GTL]
+   Generated File[RadarPCB.DOC.GBL]
+   Generated File[RadarPCB.DOC.GM1]
+   Generated File[RadarPCB.DOC.EXTREP]
+   Generated File[RadarPCB.DOC.REP]
+
+
+Files Generated   : 5
+Documents Printed : 0
+
+Finished Output Generation At 13:10:31 On 19/06/2026
