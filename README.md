@@ -34,7 +34,7 @@ Une cible en mouvement décale la fréquence de l'onde réfléchie : `fd = 2·v�
 
 ### 1. Chaîne de traitement du signal
 
-Amplification multi-étages (ampli-op quadruple), puis mise en forme. Captures oscilloscope aux trois points de mesure :
+Amplification multi-étages (amplis-op), puis mise en forme. Captures oscilloscope aux trois points de mesure :
 
 | Après amplification | Signal bruité | Signal carré |
 |---|---|---|
@@ -46,21 +46,23 @@ Schéma : ![Amplification](docs/img/slide_05.jpg)
 
 Mesure de la période du signal carré, conversion en vitesse, affichage. Tests logiciels à l'oscilloscope :
 
-![Période](docs/img/slide_11.jpg) ![Tests](docs/img/slide_12.jpg)
+![Période](docs/img/slide_10.jpg) ![Tests](docs/img/slide_11.jpg)
 
 ### 3. Communication LoRa
 
 Optimisation du paquet, transmission asynchrone, arbitrage matériel et routage PCB (SX1272, SPI, 3,3 V).
 
-![LoRa](docs/img/slide_13.jpg)
+![LoRa](docs/img/slide_12.jpg)
 
 ### 4. PCB & alimentation
 
-![Alimentation](docs/img/slide_14.jpg)
+![Alimentation](docs/img/slide_13.jpg)
+
+Support du HB100 : ![Support](docs/img/slide_16.jpg)
 
 | Dessus | Dessous |
 |---|---|
-| ![Dessus](docs/img/slide_15.jpg) | ![Dessous](docs/img/slide_16.jpg) |
+| ![Dessus](docs/img/slide_14.jpg) | ![Dessous](docs/img/slide_15.jpg) |
 
 ### 5. Bilan
 
