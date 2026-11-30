@@ -8,7 +8,8 @@ Ressources retrouvées le 30/11/2026. **Le code firmware (main.c, lcd.h, .hex) e
 | `PCB/gerber_cam/` | Sorties Gerber/drill/pick&place, DRC |
 | `Altium_ProjetFinAnnee/` | Premier projet Altium (mai 2026, schéma seul) |
 | `MPLAB_skeleton/` | Squelette MPLAB X `radar.X` (Makefile + nbproject, sans source) |
+| `media/` | Vidéo de debug du 24/06/2026 |
 | `docs/` | `Radar de vitesse.pdf` (sujet) |
 
 Notes : le `.PrjPcb` référence le PcbDoc sous `Desktop\RadarPCB.DOC.PCBDOC` ; ajouter `PCB/Radar/RadarPCB.DOC.PCBDOC` au projet à la main. Fichier PCB non ouvert dans Altium (non vérifié).
-Manque : vidéo de debug `WhatsApp Video 2026-06-24 at 13.21.03.mp4`, captures d'écran de juin 2026.
+Vidéo de debug (24/06/2026) dans `media/`. Manque : captures d'écran de juin 2026.
